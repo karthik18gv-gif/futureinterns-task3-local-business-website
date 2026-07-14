@@ -75,6 +75,8 @@ Just open `index.html` in a browser, or serve it:
 ```bash
 python -m http.server 8000
 # visit http://localhost:8000
+
+Netlify link -> task2-localbussiness-148dbb.netlify.app
 ```
 
 ## 🌐 Deployment (free options)
